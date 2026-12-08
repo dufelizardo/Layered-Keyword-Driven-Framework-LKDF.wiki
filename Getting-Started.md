@@ -6,7 +6,7 @@ Each example has a self-locating run script that writes the reports to the examp
 forwards extra arguments to `robot`:
 
 ```bash
-cd exemples/exemple_robot_framework/petstore_api_v_2
+cd examples/example_robot_framework/petstore_api_v_2
 ./run_tests.sh --dryrun     # syntax and import check only, no HTTP
 ./run_tests.sh              # full run against the example's target
 ```
